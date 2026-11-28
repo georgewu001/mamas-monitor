@@ -34,12 +34,12 @@ jobs:
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       PARTY_SIZE: "2"
-      START_DATE: "2026-11-22"
-      END_DATE: "2026-11-25"
+      START_DATE: "2026-12-07"
+      END_DATE: "2026-12-07"
       # Optional time window (Hawaii time, 24h). Leave empty for any time.
-      EARLIEST_TIME: ""
-      LATEST_TIME: ""
-      YOUR_TZ: "America/Chicago"
+      EARLIEST_TIME: "11:30"
+      LATEST_TIME: "15:30"
+      YOUR_TZ: "America/Los_Angeles"
       HEARTBEAT_HOUR: "9"
     steps:
       - uses: actions/checkout@v4
