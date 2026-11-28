@@ -1,4 +1,4 @@
-# Mama's Fish House table monitor
+# Mama's Fish House table monitor 
 
 Checks Mama's Fish House (Paia, Maui) for an open table for **2 guests, Nov 22–25, 2026**
 and pushes an alert to your phone the moment one opens. It runs free on GitHub Actions.
