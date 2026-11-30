@@ -37,7 +37,7 @@ jobs:
       START_DATE: "2026-12-07"
       END_DATE: "2026-12-07"
       # Optional time window (Hawaii time, 24h). Leave empty for any time.
-      EARLIEST_TIME: "11:30"
+      EARLIEST_TIME: "11:45"
       LATEST_TIME: "15:30"
       YOUR_TZ: "America/Los_Angeles"
       HEARTBEAT_HOUR: "9"
